@@ -1,0 +1,90 @@
+/* Hallmark v2 | YK Clip | app | custom graphite and orange */
+/* Critique: keep editing controls distinct from video colors and limit emphasis to selection and action. */
+:root {
+  --wave: #505157;
+  --ink: #17100c;
+  --tint: #35241b;
+  --focus: #ffb384;
+
+  --font-mono: var(--font-sans);
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: dark;
+  color: #f5f5f7;
+  background-color: var(--bg-main);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --bg-main: #101113;
+  --bg-surface: #191a1d;
+  --bg-surface-elevated: #222327;
+  --bg-surface-hover: #2b2c30;
+  --bg-input: #111215;
+
+  --border-color: #323338;
+  --border-muted: #292a2e;
+  --border-active: #71737b;
+  --border-glow: transparent;
+  --border-color-glow: transparent;
+
+  --primary: #ff792f;
+  --primary-hover: #ff9459;
+  --primary-glow: transparent;
+
+  --secondary: #ff985f;
+  --secondary-glow: transparent;
+
+  --neon-cyan: #ff985f;
+  --neon-cyan-glow: transparent;
+
+  --neon-orange: #ff6600;
+  --neon-orange-glow: transparent;
+
+  --neon-green: #74d6ac;
+  --neon-green-glow: transparent;
+  --accent: #ff985f;
+  --accent-glow: transparent;
+
+  --neon-yellow: #ffea00;
+  --neon-yellow-glow: transparent;
+
+  --neon-red: #ff7971;
+  --neon-red-glow: transparent;
+
+  --accent-red: #ff1e27;
+  --accent-red-glow: transparent;
+
+  --text-primary: #f6f5f2;
+  --text-secondary: #c2c3c8;
+  --text-muted: #a1a3ac;
+  --text-disabled: #888991;
+
+  --status-warning: #f59e0b;
+  --status-warning-glow: transparent;
+  --status-warning-bg: rgba(245, 158, 11, 0.12);
+  --status-success: #10b981;
+  --status-success-glow: transparent;
+  --status-success-bg: rgba(16, 185, 129, 0.12);
+  --status-error: #ff1e27;
+  --status-error-glow: transparent;
+  --status-error-bg: rgba(255, 30, 39, 0.15);
+  --status-info: #f9af84;
+  --status-info-glow: transparent;
+  --status-info-bg: rgba(0, 240, 255, 0.1);
+
+  --radius-sharp: 8px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  --transition-fast: background-color 0.12s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: background-color 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}

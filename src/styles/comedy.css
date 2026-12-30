@@ -1,0 +1,30 @@
+#comedy-director {
+  display:grid; gap:12px; min-width:0; margin:16px 0; padding:16px;
+  scroll-margin-top:84px; background:var(--bg-input); border:1px solid var(--border-color);
+  border-radius:12px; font:14px/1.5 system-ui,sans-serif; color:#edeef6;
+  overflow-wrap:anywhere;
+}
+#comedy-director fieldset { display:grid; gap:10px; padding:0; margin:0; min-width:0; border:0 }
+#comedy-director :is(header,div,label) { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px }
+#comedy-director header { justify-content:space-between; color:var(--secondary); font-size:15px }
+#comedy-director label { gap:6px; max-width:100%; font-size:13px }
+#comedy-director article { display:grid; min-width:0; gap:10px; padding:12px; background:var(--bg-surface); border-radius:9px; border:1px solid var(--border-color) }
+#comedy-director article[draggable=true] strong { cursor:grab }
+#comedy-director details { border-top:1px solid var(--border-color); padding-top:8px; min-width:0 }
+#comedy-director details > :not(summary) { margin-top:10px }
+#comedy-director summary { cursor:pointer; font-weight:600 }
+#comedy-director :is(input,button,select,.cd-main) {
+  box-sizing:border-box; min-width:0; max-width:100%; padding:7px 9px;
+  background:var(--bg-input); color:inherit; border:1px solid var(--border-color); border-radius:6px; font:inherit;
+}
+#comedy-director input[type=checkbox] { width:16px; height:16px; margin:0; accent-color:var(--secondary) }
+#comedy-director input[type=number] { width:80px }
+#comedy-director input:not([type]) { width:100% }
+#comedy-director button { cursor:pointer; background:#24293c; font-size:13px }
+#comedy-director button:is(:hover,[aria-pressed=true]) { border-color:var(--secondary) }
+#comedy-director .cd-main { color:#031b21; text-decoration:none; background:var(--secondary); font-weight:700; text-align:center; padding:11px }
+#comedy-director :is(input,button):disabled { opacity:.5; cursor:default }
+#comedy-director small { display:block; color:var(--text-muted); font-size:12px }
+#comedy-director [role=alert] { color:#ff998f }
+#comedy-director video { display:block; width:min(100%,330px); max-height:65vh; margin:auto; background:black }
+#comedy-director [role=status] { position:sticky; bottom:10px; background:var(--bg-surface); padding:12px; border:1px solid var(--secondary); z-index:2 }

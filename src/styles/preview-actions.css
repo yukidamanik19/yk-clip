@@ -1,0 +1,29 @@
+.clip-quick {
+  width:100%; box-sizing:border-box; display:grid; gap:7px; flex:none;
+  padding:12px; background:var(--bg-input); border:1px solid #343544; border-radius:12px;
+  color:#f3f4fa; font-size:13px; line-height:1.35;
+}
+.clip-quick button {
+  display:flex; align-items:center; justify-content:center; gap:7px;
+  min-height:36px; padding:6px 8px; background:var(--bg-input); color:inherit;
+  border:1px solid var(--border-color); border-radius:7px; cursor:pointer; font:inherit; font-weight:600;
+}
+.clip-quick button:enabled:hover { border-color:var(--secondary); filter:brightness(1.14) }
+.clip-quick button:focus-visible { outline:2px solid var(--secondary); outline-offset:2px }
+.clip-quick button:disabled { opacity:.5; cursor:default }
+.clip-quick button[aria-pressed=true] {background:var(--tint);color:var(--secondary);border-color:var(--tint)}
+.clip-quick .cq-render { background:var(--secondary); color:#08141c; border-color:transparent }
+.cq-nav,.cq-row {display:grid;gap:8px;grid-template-columns:38px 1fr 38px;text-align:center;align-items:center}
+.cq-row {grid-template-columns:1.6fr 1fr}
+.cq-nav span,.clip-quick small {display:block;color:#adb6c9;font-size:11px;text-align:center}
+.cq-title {overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-align:center;margin:2px 0 4px}
+.clip-quick [role=alert] {color:#ffa4a4;overflow-wrap:anywhere}
+/* Scale the entire canvas, including overlays, to leave room for the controls. */
+@media (max-height:1050px) { .preview-sticky-wrap .real-preview-container:not(.is-landscape) { zoom:.82 } }
+@media (max-height:925px) { .preview-sticky-wrap .real-preview-container:not(.is-landscape) { zoom:.67 } }
+@media (max-height:835px) { .preview-sticky-wrap .real-preview-container:not(.is-landscape) { zoom:.55 } }
+@media (max-height:760px) {
+  .clip-quick {gap:5px;padding:8px}
+  .clip-quick button {min-height:32px;padding:4px 6px}
+  .preview-sticky-wrap .real-preview-container:not(.is-landscape) {zoom:.49}
+}
